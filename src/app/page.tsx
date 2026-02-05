@@ -40,7 +40,7 @@ export default function Home() {
         {/* Background Image */}
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=2070&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?q=80&w=2070&auto=format&fit=crop"
             alt="Premium grilled mackerel"
             fill
             className="object-cover object-center"
@@ -123,7 +123,7 @@ export default function Home() {
               <div className="flex-1 order-1 md:order-2">
                 <div className="relative aspect-square overflow-hidden rounded-sm">
                   <Image
-                    src="https://images.unsplash.com/photo-1621852004158-b3913075d9d9?q=80&w=2070&auto=format&fit=crop"
+                    src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?q=80&w=2070&auto=format&fit=crop"
                     alt="Mackerel fat layer cross-section"
                     fill
                     className="object-cover hover:scale-105 transition-transform duration-700"
@@ -142,7 +142,7 @@ export default function Home() {
               <div className="flex-1">
                 <div className="relative aspect-square overflow-hidden rounded-sm">
                   <Image
-                    src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=2070&auto=format&fit=crop"
+                    src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop"
                     alt="Sizzling mackerel"
                     fill
                     className="object-cover hover:scale-105 transition-transform duration-700"
@@ -177,7 +177,7 @@ export default function Home() {
         {/* Full-width Background */}
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=2070&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=2070&auto=format&fit=crop"
             alt="Sizzling mackerel"
             fill
             className="object-cover"
@@ -210,7 +210,7 @@ export default function Home() {
           <div className="mt-16 max-w-4xl mx-auto">
             <div className="relative aspect-video bg-[#1A1A1A] rounded-sm overflow-hidden border border-[#C9A962]/20">
               <Image
-                src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=2070&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=2070&auto=format&fit=crop"
                 alt="Cooking video placeholder"
                 fill
                 className="object-cover opacity-80"
@@ -241,7 +241,7 @@ export default function Home() {
             >
               <div className="relative aspect-square overflow-hidden rounded-sm">
                 <Image
-                  src="https://images.unsplash.com/photo-1580476262716-6cbb92604644?q=80&w=1587&auto=format&fit=crop"
+                  src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop"
                   alt="Master craftsman removing bones"
                   fill
                   className="object-cover"
@@ -320,7 +320,7 @@ export default function Home() {
           >
             <div className="relative aspect-video overflow-hidden rounded-sm">
               <Image
-                src="https://images.unsplash.com/photo-1606850246029-dd00bd5d0d29?q=80&w=2069&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1577003811926-53b288a6e5d0?q=80&w=2070&auto=format&fit=crop"
                 alt="Premium gift box packaging"
                 fill
                 className="object-cover"
